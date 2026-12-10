@@ -1471,6 +1471,9 @@ body.menu-open { overflow: hidden; }
 @media (max-width: 400px) {
   .brand-name { font-size: 17px; letter-spacing: .28em; }
   .stats b { font-size: 1.6rem; }
+  .btn { white-space: normal; font-size: 9.5px; letter-spacing: .12em; padding: 15px 18px; line-height: 1.5; }
+  .hero-cta .btn,
+  .order-form .btn { padding-inline: 14px; }
 }
 
 /* ---------- 23. Accessibilité / mouvement réduit ---------- */

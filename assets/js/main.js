@@ -14,7 +14,7 @@
   const dict = {
     fr: {
       'meta.title': 'Izem — Charbon de coco premium | 1 kg, 2 h de braise, sans odeur',
-      'meta.desc': 'Charbon de noix de coco Izem : briquettes 100 % coco pressées sans additif chimique, 7 500 kcal/kg, 1,8 % de cendres, 2 h de combustion. Boîte de 1 kg. Commande directe sur WhatsApp, livraison au Maroc.',
+      'meta.desc': 'Charbon de noix de coco Izem : briquettes 100 % coco pressées sans additif chimique, 7 500 kcal/kg, 1,8 % de cendres, 2 h de combustion. Boîte de 1 kg. Commande directe en ligne, livraison au Maroc.',
 
       'a11y.skip': 'Aller au contenu',
       'a11y.menuOpen': 'Ouvrir le menu',
@@ -33,7 +33,7 @@
       'hero.kicker': 'Charbon de noix de coco — Indonésie',
       'hero.title': 'Le charbon de coco,<br><em>élevé au rang d’art.</em>',
       'hero.lead': 'Briquettes 100 % coco, pressées sans additif chimique. Deux heures de braise stable, sans odeur acre — pour la chicha, le barbecue et l’encens.',
-      'hero.cta1': 'Commander sur WhatsApp',
+      'hero.cta1': 'Commander maintenant',
       'hero.cta2': 'Découvrir le produit',
       'hero.meta1': '1 kg',
       'hero.meta2': '120 briquettes',
@@ -143,12 +143,14 @@
 
       'order.kicker': 'Commander',
       'order.title': 'Parlons de <em>votre commande.</em>',
-      'order.lead': 'Particuliers, cafés-lounges, revendeurs : remplissez le formulaire. Il s’ouvre directement dans WhatsApp avec votre demande.',
+      'order.lead': 'Particuliers, cafés-lounges, revendeurs : remplissez le formulaire. Votre commande nous parvient directement ; nous confirmons ensuite le tarif et la livraison.',
       'order.formTitle': 'Votre commande',
       'order.name': 'Nom complet',
       'order.namePh': 'Votre nom',
       'order.city': 'Ville',
       'order.cityPh': 'Casablanca',
+      'order.phone': 'Téléphone / WhatsApp',
+      'order.phonePh': '+212 6 61 10 77 44',
       'order.profile': 'Profil',
       'order.p1': 'Particulier',
       'order.p2': 'Café / lounge chicha',
@@ -161,15 +163,22 @@
       'order.msg': 'Message',
       'order.optional': '(optionnel)',
       'order.msgPh': 'Précisions, adresse de livraison, délai souhaité…',
-      'order.error': 'Merci de renseigner votre nom et votre ville.',
-      'order.submit': 'Envoyer sur WhatsApp',
+      'order.error': 'Merci de renseigner votre nom, votre ville et un téléphone valide.',
+      'order.submit': 'Envoyer ma commande',
+      'order.sending': 'Envoi en cours…',
+      'order.sendError': 'L’envoi a échoué. Réessayez, ou envoyez votre commande sur WhatsApp.',
+      'order.doneKicker': 'Commande enregistrée',
+      'order.doneTitle': 'Merci, c’est noté.',
+      'order.doneText': 'Votre commande nous est parvenue. Nous vous contactons pour confirmer le tarif et la livraison.',
+      'order.doneWa': 'Confirmer sur WhatsApp',
+      'order.doneNew': 'Nouvelle commande',
       'order.hours': 'Réponse sous 24 h ouvrées — lundi au samedi.',
       'order.summary': 'Votre sélection',
       'order.sumProduct': 'Produit',
       'order.sumFormat': 'Format',
       'order.sumQty': 'Quantité',
       'order.sumWeight': 'Poids total',
-      'order.sumNote': 'Tarif et livraison confirmés sur WhatsApp. Aucun paiement en ligne.',
+      'order.sumNote': 'Tarif et livraison confirmés par téléphone ou WhatsApp. Aucun paiement en ligne.',
       'order.wa': 'Discuter sur WhatsApp',
       'order.addr': '64, rue Abdellah El Mediouini — Casablanca',
 
@@ -206,7 +215,7 @@
 
     ar: {
       'meta.title': 'إيزم — فحم جوز الهند الفاخر | 1 كغ، ساعتان من الجمر، دون رائحة',
-      'meta.desc': 'فحم جوز الهند إيزم: قوالب 100٪ من قشرة جوز الهند مضغوطة دون إضافات كيميائية، 7 500 كيلو كالوري/كغ، رماد 1,8٪، احتراق ساعتين. علبة 1 كغ. الطلب عبر واتساب، التوصيل في المغرب.',
+      'meta.desc': 'فحم جوز الهند إيزم: قوالب 100٪ من قشرة جوز الهند مضغوطة دون إضافات كيميائية، 7 500 كيلو كالوري/كغ، رماد 1,8٪، احتراق ساعتين. علبة 1 كغ. اطلب مباشرة، والتوصيل في المغرب.',
 
       'a11y.skip': 'انتقل إلى المحتوى',
       'a11y.menuOpen': 'فتح القائمة',
@@ -225,7 +234,7 @@
       'hero.kicker': 'فحم جوز الهند — إندونيسيا',
       'hero.title': 'فحم جوز الهند،<br><em>في أرقى صوره.</em>',
       'hero.lead': 'قوالب فحم 100٪ من قشرة جوز الهند، مضغوطة دون أي إضافة كيميائية. ساعتان من الجمر الثابت، دون رائحة نفّاذة — للشيشة والشواء والبخور.',
-      'hero.cta1': 'اطلب عبر واتساب',
+      'hero.cta1': 'اطلب الآن',
       'hero.cta2': 'اكتشف المنتج',
       'hero.meta1': '1 كغ',
       'hero.meta2': '120 قطعة',
@@ -335,12 +344,14 @@
 
       'order.kicker': 'اطلب',
       'order.title': 'لنتحدث عن <em>طلبك.</em>',
-      'order.lead': 'أفراد، مقاهي وصالات، موزعون: املأ الاستمارة. ستُفتح مباشرة في واتساب مع طلبك.',
+      'order.lead': 'أفراد، مقاهي وصالات، موزعون: املأ الاستمارة. يصلنا طلبك مباشرة، ثم نؤكد السعر والتوصيل.',
       'order.formTitle': 'طلبك',
       'order.name': 'الاسم الكامل',
       'order.namePh': 'اسمك',
       'order.city': 'المدينة',
       'order.cityPh': 'الدار البيضاء',
+      'order.phone': 'الهاتف / واتساب',
+      'order.phonePh': '+212 6 61 10 77 44',
       'order.profile': 'الصفة',
       'order.p1': 'فرد',
       'order.p2': 'مقهى / صالة شيشة',
@@ -353,15 +364,22 @@
       'order.msg': 'رسالة',
       'order.optional': '(اختياري)',
       'order.msgPh': 'تفاصيل، عنوان التوصيل، المدة المطلوبة…',
-      'order.error': 'يرجى إدخال الاسم والمدينة.',
-      'order.submit': 'أرسل عبر واتساب',
+      'order.error': 'يرجى إدخال الاسم والمدينة ورقم هاتف صحيح.',
+      'order.submit': 'أرسل طلبي',
+      'order.sending': 'جارٍ الإرسال…',
+      'order.sendError': 'فشل الإرسال. أعد المحاولة، أو أرسل طلبك عبر واتساب.',
+      'order.doneKicker': 'تم تسجيل الطلب',
+      'order.doneTitle': 'شكرًا، تم التسجيل.',
+      'order.doneText': 'وصلنا طلبك. سنتواصل معك لتأكيد السعر والتوصيل.',
+      'order.doneWa': 'التأكيد عبر واتساب',
+      'order.doneNew': 'طلب جديد',
       'order.hours': 'الرد خلال 24 ساعة عمل — من الاثنين إلى السبت.',
       'order.summary': 'اختيارك',
       'order.sumProduct': 'المنتج',
       'order.sumFormat': 'الحجم',
       'order.sumQty': 'الكمية',
       'order.sumWeight': 'الوزن الإجمالي',
-      'order.sumNote': 'السعر والتوصيل يُؤكدان عبر واتساب. لا يوجد دفع إلكتروني.',
+      'order.sumNote': 'السعر والتوصيل يُؤكدان عبر الهاتف أو واتساب. لا يوجد دفع إلكتروني.',
       'order.wa': 'تواصل عبر واتساب',
       'order.addr': '64، شارع عبد الله المديوني — الدار البيضاء',
 
@@ -399,6 +417,14 @@
 
   const WA_NUMBER = '212661107744';
   const STORAGE_KEY = 'izem-lang';
+
+  /* Google Sheet — collez ici l’URL du Web App Apps Script (finissant par /exec).
+     Voir google-sheet/README.md. Tant que cette valeur est vide, le formulaire
+     continue d’ouvrir WhatsApp comme avant. */
+  const SHEET_ENDPOINT = '';
+
+  const SHEET_MIN_DELAY = 1200; // anti-spam : temps minimal avant envoi
+  let formOpenedAt = Date.now();
   let lang = 'fr';
 
   /* ---------------------------------------------------------
@@ -412,11 +438,17 @@
   const nav        = $('#nav');
   const form       = $('#orderForm');
   const formError  = $('#formError');
+  const submitBtn  = $('#orderSubmit');
+  const submitLbl  = submitBtn ? submitBtn.querySelector('span') : null;
   const fmtSelect  = $('#fFormat');
   const qtyInput   = $('#fQty');
   const sumFormat  = $('#sumFormat');
   const sumQty     = $('#sumQty');
   const sumWeight  = $('#sumWeight');
+  const donePanel  = $('#orderDone');
+  const doneRecap  = $('#doneRecap');
+  const doneWa     = $('#doneWa');
+  const doneNew    = $('#doneNew');
   const galleryImg = $('#galleryImg');
   const galleryCap = $('#galleryCap');
   const galleryMain = $('.gallery-main');
@@ -599,55 +631,167 @@
     });
   });
 
-  form?.addEventListener('submit', e => {
-    e.preventDefault();
-    const nameEl = $('#fName');
-    const cityEl = $('#fCity');
-    const name = nameEl.value.trim();
-    const city = cityEl.value.trim();
-
-    if (!name || !city) {
-      if (formError) formError.hidden = false;
-      (!name ? nameEl : cityEl).focus();
-      return;
-    }
-    if (formError) formError.hidden = true;
-
-    const profileEl = $('#fProfile');
-    const profile = profileEl.selectedOptions[0]?.textContent.trim() || '';
-    const formatLabel = (fmtSelect.selectedOptions[0]?.textContent || '').split('—')[0].trim();
-    const qty = clampQty();
-    const message = $('#fMsg').value.trim();
-
+  function buildOrderText(order) {
     const lines = lang === 'ar'
       ? [
           'مرحبًا إيزم،',
           'أرغب في طلب:',
           '• المنتج: Izem Coconut Charcoal 1 kg',
-          `• الحجم: ${formatLabel}`,
-          `• الكمية: ${qty} علبة`,
-          `• الاسم: ${name}`,
-          `• المدينة: ${city}`,
-          `• الصفة: ${profile}`
+          `• الحجم: ${order.formatLabel}`,
+          `• الكمية: ${order.qty} علبة`,
+          `• الاسم: ${order.name}`,
+          `• الهاتف: ${order.phone}`,
+          `• المدينة: ${order.city}`,
+          `• الصفة: ${order.profile}`
         ]
       : [
           'Bonjour Izem,',
           'Je souhaite commander :',
           '• Produit : Izem Coconut Charcoal 1 kg',
-          `• Format : ${formatLabel}`,
-          `• Quantité : ${qty} boîte${qty > 1 ? 's' : ''}`,
-          `• Nom : ${name}`,
-          `• Ville : ${city}`,
-          `• Profil : ${profile}`
+          `• Format : ${order.formatLabel}`,
+          `• Quantité : ${order.qty} boîte${order.qty > 1 ? 's' : ''}`,
+          `• Nom : ${order.name}`,
+          `• Téléphone : ${order.phone}`,
+          `• Ville : ${order.city}`,
+          `• Profil : ${order.profile}`
         ];
 
-    if (message) lines.push(lang === 'ar' ? `• رسالة: ${message}` : `• Message : ${message}`);
+    if (order.message) {
+      lines.push(lang === 'ar' ? `• رسالة: ${order.message}` : `• Message : ${order.message}`);
+    }
+    return lines.join('\n');
+  }
 
-    const url = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
-    window.open(url, '_blank', 'noopener');
+  function waUrl(text) {
+    return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`;
+  }
+
+  function setBusy(busy) {
+    if (submitBtn) submitBtn.disabled = busy;
+    if (submitLbl) submitLbl.textContent = busy ? t('order.sending') : t('order.submit');
+    if (form) form.classList.toggle('is-busy', busy);
+  }
+
+  function showDone(order) {
+    if (!donePanel) return;
+    if (doneRecap) {
+      doneRecap.textContent = '';
+      const qtyLabel = lang === 'ar'
+        ? `${order.qty} علبة`
+        : `${order.qty} boîte${order.qty > 1 ? 's' : ''}`;
+      [
+        [t('order.sumFormat'), order.formatLabel],
+        [t('order.sumQty'), qtyLabel],
+        [t('order.name'), order.name],
+        [t('order.phone'), order.phone]
+      ].forEach(([label, value]) => {
+        const li = document.createElement('li');
+        const span = document.createElement('span');
+        const b = document.createElement('b');
+        span.textContent = label;
+        b.textContent = value;
+        li.append(span, b);
+        doneRecap.append(li);
+      });
+    }
+    if (doneWa) doneWa.href = waUrl(order.text);
+    if (form) form.hidden = true;
+    donePanel.hidden = false;
+    donePanel.focus?.();
+    donePanel.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+  }
+
+  form?.addEventListener('submit', async e => {
+    e.preventDefault();
+    const nameEl = $('#fName');
+    const cityEl = $('#fCity');
+    const phoneEl = $('#fPhone');
+    const name = nameEl.value.trim();
+    const city = cityEl.value.trim();
+    const phone = phoneEl.value.trim();
+    const digits = phone.replace(/\D/g, '');
+
+    if (!name || !city || digits.length < 8) {
+      if (formError) formError.hidden = false;
+      (!name ? nameEl : !city ? cityEl : phoneEl).focus();
+      return;
+    }
+    if (formError) formError.hidden = true;
+
+    const profileEl = $('#fProfile');
+    const order = {
+      name,
+      city,
+      phone,
+      profile: profileEl.selectedOptions[0]?.textContent.trim() || '',
+      formatLabel: (fmtSelect.selectedOptions[0]?.textContent || '').split('—')[0].trim(),
+      format: fmtSelect.value,
+      qty: clampQty(),
+      message: $('#fMsg').value.trim()
+    };
+    order.text = buildOrderText(order);
+
+    /* Pas encore d’URL Google Sheet : comportement WhatsApp d’origine. */
+    if (!SHEET_ENDPOINT) {
+      window.open(waUrl(order.text), '_blank', 'noopener');
+      return;
+    }
+
+    const honey = $('#fWebsite');
+    if (honey && honey.value.trim()) return;
+    if (Date.now() - formOpenedAt < SHEET_MIN_DELAY) return;
+
+    setBusy(true);
+    const payload = {
+      name: order.name,
+      phone: order.phone,
+      city: order.city,
+      profile: $('#fProfile').value,
+      format: order.format,
+      qty: order.qty,
+      message: order.message,
+      lang,
+      page: location.href,
+      ref: `IZ-${Date.now().toString(36).toUpperCase()}`,
+      elapsed: Date.now() - formOpenedAt,
+      website: ''
+    };
+
+    try {
+      await fetch(SHEET_ENDPOINT, {
+        method: 'POST',
+        mode: 'no-cors',
+        cache: 'no-store',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify(payload)
+      });
+      setBusy(false);
+      formOpenedAt = Date.now();
+      showDone(order);
+    } catch (err) {
+      setBusy(false);
+      if (formError) {
+        formError.innerHTML = `${t('order.sendError')} ` +
+          `<a href="${waUrl(order.text)}" target="_blank" rel="noopener">WhatsApp</a>`;
+        formError.hidden = false;
+      }
+    }
   });
 
-  ['#fName', '#fCity'].forEach(sel => {
+  doneNew?.addEventListener('click', () => {
+    form?.reset();
+    if (fmtSelect) fmtSelect.value = '120';
+    if (formError) formError.hidden = true;
+    updateSummary();
+    if (donePanel) donePanel.hidden = true;
+    if (form) form.hidden = false;
+    formOpenedAt = Date.now();
+    setBusy(false);
+    form?.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
+    $('#fName')?.focus();
+  });
+
+  ['#fName', '#fCity', '#fPhone'].forEach(sel => {
     $(sel)?.addEventListener('input', () => {
       if (formError) formError.hidden = true;
     });

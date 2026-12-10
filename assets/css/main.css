@@ -1078,6 +1078,71 @@ html[lang="ar"] .field label { letter-spacing: 0; font-size: .75rem; }
   color: rgba(169, 154, 128, .7);
 }
 .order-form .btn { margin-top: 6px; }
+.order-form.is-busy { opacity: .82; }
+.order-form .btn[disabled] { cursor: wait; opacity: .7; }
+
+/* Champ piège (anti-spam) — masqué visuellement, accessible aux robots */
+.hp {
+  position: absolute !important;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+/* Confirmation après enregistrement dans le Google Sheet */
+.order-done {
+  background: linear-gradient(180deg, #0c0a08, #090807);
+  border: 1px solid rgba(233, 185, 73, .34);
+  padding: clamp(24px, 3.4vw, 42px);
+  text-align: center;
+}
+.order-done:focus { outline: none; }
+.done-badge {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 18px;
+  border: 1px solid rgba(233, 185, 73, .5);
+  border-radius: 50%;
+  color: var(--gold);
+  background: radial-gradient(circle, rgba(233, 185, 73, .14), transparent 70%);
+}
+.done-badge svg { width: 24px; height: 24px; }
+.order-done .kicker { margin-bottom: 10px; }
+.order-done .mini-title { margin-bottom: 10px; }
+.done-text {
+  max-width: 42ch;
+  margin: 0 auto 22px;
+  font-size: .88rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.done-recap {
+  margin: 0 0 22px;
+  padding: 16px 0;
+  border-block: 1px solid var(--line);
+  display: grid;
+  gap: 10px;
+  text-align: start;
+}
+.done-recap li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: .85rem;
+}
+.done-recap li span {
+  font-size: .64rem;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.done-recap li b { font-weight: 500; }
+.order-done .btn { margin-top: 0; }
+.order-done .btn + .btn { margin-top: 10px; }
 
 .sum-card {
   background: linear-gradient(180deg, #0e0c09, #080706);

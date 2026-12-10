@@ -1,0 +1,12 @@
+# —— Fichiers de travail ——
+_qa.html
+*.log
+
+# —— Sources lourdes (non nécessaires au site) ——
+assets/packs/
+assets/logo.png
+
+# —— Système ——
+Thumbs.db
+desktop.ini
+.DS_Store
